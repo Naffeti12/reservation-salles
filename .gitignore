@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+
+# Build output
+build/
+target/
+out/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+.metadata/
+
+# IDE files
+*.iml
+.idea/
+
+# Logs
+*.log
+
+# OS files
+desktop.ini
+.DS_Store
+Thumbs.db
